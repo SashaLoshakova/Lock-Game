@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Кодовый замок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="door-screen" class="screen active">
+        <div class="door-wrapper">
+            <img src="assets/door.png" alt="Дверь с кодовым замком" class="door-image">
+            <div id="lock-zone" class="lock-zone"></div>
+        </div>
+    </div>
+
+    <div id="lock-screen" class="screen">
+        <button id="back-btn" class="back-button">← Назад</button>
+        <div class="lock-wrapper">
+            <img src="assets/lock.svg" alt="Кодовый замок" class="lock-image">
+            
+            <div id="display" class="display">_ _ _ _</div>
+            
+            <button class="digit-button" data-digit="1">1</button>
+            <button class="digit-button" data-digit="2">2</button>
+            <button class="digit-button" data-digit="3">3</button>
+            <button class="digit-button" data-digit="4">4</button>
+            <button class="digit-button" data-digit="5">5</button>
+            <button class="digit-button" data-digit="6">6</button>
+            <button class="digit-button" data-digit="7">7</button>
+            <button class="digit-button" data-digit="8">8</button>
+            <button class="digit-button" data-digit="9">9</button>
+            
+            <button class="decor-button star">*</button>
+            <button class="digit-button" data-digit="0">0</button>
+            <button class="decor-button hash">#</button>
+        </div>
+    </div>
+
+    <div id="final-screen" class="screen">
+        <div class="door-wrapper">
+            <img src="assets/final.png" alt="Дверь открыта" class="final-image">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
