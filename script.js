@@ -13,16 +13,21 @@ const backBtn = document.getElementById('back-btn');
 
 function switchScreen(screenName) {
     doorScreen.classList.remove('active');
+    doorScreen.classList.remove('blurred');
     lockScreen.classList.remove('active');
     finalScreen.classList.remove('active');
     
     if (screenName === 'door') {
         doorScreen.classList.add('active');
     } else if (screenName === 'lock') {
+        doorScreen.classList.add('active');
+        doorScreen.classList.add('blurred');
         lockScreen.classList.add('active');
         enteredCode = '';
         updateDisplay();
     } else if (screenName === 'final') {
+        doorScreen.classList.add('active');
+        doorScreen.classList.add('blurred');
         finalScreen.classList.add('active');
     }
     

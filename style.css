@@ -39,6 +39,18 @@ html, body {
     text-align: center;
 }
 
+#door-screen {
+    transition: filter 0.4s ease;
+}
+
+#door-screen.blurred {
+    filter: blur(20px);
+}
+
+#lock-screen, #final-screen {
+    background-color: transparent;
+}
+
 .door-wrapper {
     position: relative;
     display: inline-block; 
@@ -104,7 +116,7 @@ box-shadow: 0 0 35px rgba(255, 215, 0, 0.7);
     margin: 0 auto;
     text-align: left;
     box-shadow: 0 0 30px rgba(0,0,0,0.8);
-    background-color: #000;
+    background-color: transparent;
     vertical-align: top;
 }
 
@@ -214,7 +226,7 @@ box-shadow: 0 0 35px rgba(255, 215, 0, 0.7);
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: hidden; 
+    overflow: hidden;
 }
 
 .final-image {
